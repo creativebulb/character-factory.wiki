@@ -1,5 +1,6 @@
 # 참고 자료
 * 그림 조합 모듈 예제(Game of Throne) : http://www.jointherealm.com/sigil.html
+* 동적인 캐릭터를 이용한 이력서 예제 : http://www.rleonardi.com/interactive-resume/
 
 # html5 canvas 튜토리얼
 * tutsplus : http://code.tutsplus.com/courses/canvas-essentials

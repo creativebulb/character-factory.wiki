@@ -7,3 +7,6 @@
 
 # pixel editor
 * Goya Pixel Editor : http://jackschaedler.github.io/goya/
+
+# pixel manipulation
+* http://code.tutsplus.com/tutorials/canvas-from-scratch-pixel-manipulation--net-20573

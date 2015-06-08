@@ -4,3 +4,6 @@
 
 # html5 canvas 튜토리얼
 * tutsplus : http://code.tutsplus.com/courses/canvas-essentials
+
+# pixel editor
+* GOya Pixel Editor : http://jackschaedler.github.io/goya/

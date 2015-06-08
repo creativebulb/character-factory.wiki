@@ -7,6 +7,7 @@
 
 # pixel editor
 * Goya Pixel Editor : http://jackschaedler.github.io/goya/
+* Goya pixel Editor source : https://github.com/jackschaedler/goya
 
 # pixel manipulation
 * how to manipulate pixels in canvas : http://code.tutsplus.com/tutorials/canvas-from-scratch-pixel-manipulation--net-20573

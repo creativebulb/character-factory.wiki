@@ -9,4 +9,5 @@
 * Goya Pixel Editor : http://jackschaedler.github.io/goya/
 
 # pixel manipulation
-* http://code.tutsplus.com/tutorials/canvas-from-scratch-pixel-manipulation--net-20573
+* how to manipulate pixels in canvas : http://code.tutsplus.com/tutorials/canvas-from-scratch-pixel-manipulation--net-20573
+* canvas studio sample : http://www.htmlcanvasstudio.com/painterpage.aspx

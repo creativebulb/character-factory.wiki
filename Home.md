@@ -11,6 +11,7 @@
 ## pixel editor
 * Goya Pixel Editor : http://jackschaedler.github.io/goya/
 * Goya pixel Editor source : https://github.com/jackschaedler/goya
+* piskel : http://www.piskelapp.com/
 * character maker(Japanese) : http://www.icongenerators.net/pixelavatar.html
 
 ## pixel manipulation

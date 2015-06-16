@@ -13,6 +13,8 @@
 * game character hub(for windows) : http://www.sebissimos.com/gch/?p=home
 * game character maker(web) : http://www.famitsu.com/freegame/tool/chibi/index1.html
 * face maker(web) : http://gen8hedgehog.deviantart.com/art/Anime-Face-Maker-v1-0-75897890
+* face your manga : http://www.faceyourmanga.com/
+
 ## pixel editor
 * Goya Pixel Editor : http://jackschaedler.github.io/goya/
 * Goya pixel Editor source : https://github.com/jackschaedler/goya

@@ -13,6 +13,7 @@
 * Goya pixel Editor source : https://github.com/jackschaedler/goya
 * piskel : http://www.piskelapp.com/
 * character maker(Japanese) : http://www.icongenerators.net/pixelavatar.html
+* character spritesheet maker2(Japanese) : http://junkhunt.net/vx/charachip.shtml
 
 ## pixel manipulation
 * how to manipulate pixels in canvas : http://code.tutsplus.com/tutorials/canvas-from-scratch-pixel-manipulation--net-20573

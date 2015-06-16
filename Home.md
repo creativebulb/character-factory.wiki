@@ -11,6 +11,7 @@
 ## game character generator
 * free game art : http://opengameart.org/content/2d-complete-kit
 * game character hub(for windows) : http://www.sebissimos.com/gch/?p=home
+* game character maker(web) : http://www.famitsu.com/freegame/tool/chibi/index1.html
 
 ## pixel editor
 * Goya Pixel Editor : http://jackschaedler.github.io/goya/

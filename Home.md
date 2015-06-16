@@ -8,6 +8,9 @@
 ## easelJS를 이용한 게임 샘플
 * XNA game sample : http://blogs.msdn.com/b/davrous/archive/2011/09/09/html5-platformer-the-complete-port-of-the-xna-game-to-lt-canvas-gt-with-easeljs.aspx
 
+## game character generator
+* game character hub(for windows) : http://www.sebissimos.com/gch/?p=home
+
 ## pixel editor
 * Goya Pixel Editor : http://jackschaedler.github.io/goya/
 * Goya pixel Editor source : https://github.com/jackschaedler/goya

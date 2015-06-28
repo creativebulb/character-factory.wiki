@@ -5,6 +5,9 @@
 ## html5 canvas 튜토리얼
 * tutsplus : http://code.tutsplus.com/courses/canvas-essentials
 
+## clojureScript 튜토리얼
+* https://www.niwi.nz/cljs-workshop/
+
 ## easelJS를 이용한 게임 샘플
 * XNA game sample : http://blogs.msdn.com/b/davrous/archive/2011/09/09/html5-platformer-the-complete-port-of-the-xna-game-to-lt-canvas-gt-with-easeljs.aspx
 
